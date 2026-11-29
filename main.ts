@@ -8,7 +8,7 @@ import { initTables, solve } from './twophase.mjs';
 
 const I = process.env.MAKEFUN_INPUT_DIR ?? '/input';
 const O = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
-const NODES = 12_000_000;
+const NODES = 9_000_000;
 
 initTables();
 for (const id of readdirSync(I).sort()) {
